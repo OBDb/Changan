@@ -1,0 +1,15 @@
+# Real capture from Dan's 2026 UK Deepal S07 (GridLine-OBD-Summary.md / decoder_tests.swift 'verified' frames). Cases 00/01/03: Synthetic frame from GridLine decoder_tests.swift (not a recorded capture).
+command_id: 7A1.7A9.22F25C
+test_cases:
+- expected_values:
+    CHANGAN_CHG_STATUS: Complete
+  response: 7A90462F25C02
+- expected_values:
+    CHANGAN_CHG_STATUS: Idle
+  response: 7A90462F25C00
+- expected_values:
+    CHANGAN_CHG_STATUS: Charging
+  response: 7A90462F25C01
+- expected_values:
+    CHANGAN_CHG_STATUS: Stopped
+  response: 7A90462F25C03

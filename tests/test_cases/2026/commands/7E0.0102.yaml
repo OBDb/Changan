@@ -1,0 +1,5 @@
+command_id: 7E0.0102
+test_cases:
+- response: 7EB0441020000
+  expected_values:
+    DTCFRZF: 0

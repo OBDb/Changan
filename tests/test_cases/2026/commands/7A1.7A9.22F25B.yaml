@@ -1,0 +1,9 @@
+# Real capture from Dan's 2026 UK Deepal S07 (GridLine-OBD-Summary.md / decoder_tests.swift 'verified' frames). Second case: Synthetic frame from GridLine decoder_tests.swift (not a recorded capture).
+command_id: 7A1.7A9.22F25B
+test_cases:
+- expected_values:
+    CHANGAN_CHG_REQ_A: 0.0
+  response: 7A90562F25B0000
+- expected_values:
+    CHANGAN_CHG_REQ_A: 32.0
+  response: 7A90562F25B0140

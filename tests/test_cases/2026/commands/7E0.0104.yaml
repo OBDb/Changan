@@ -1,0 +1,11 @@
+command_id: 7E0.0104
+test_cases:
+- response: 7E803410400
+  expected_values:
+    LOAD_PCT: 0
+- response: 7EB03410400
+  expected_values:
+    LOAD_PCT: 0
+- response: 7EC03410400
+  expected_values:
+    LOAD_PCT: 0

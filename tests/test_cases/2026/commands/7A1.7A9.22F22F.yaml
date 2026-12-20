@@ -1,0 +1,9 @@
+# Real capture from Dan's 2026 UK Deepal S07 (GridLine-OBD-Summary.md / decoder_tests.swift 'verified' frames). Second case: Simulator frame from GridLine DeepalS07Simulator, modelled on Dan's live capture (decoder_tests.swift 'exact live-captured hex frames').
+command_id: 7A1.7A9.22F22F
+test_cases:
+- expected_values:
+    CHANGAN_HVBAT_SOC: 98.5
+  response: 7A90562F22F03D9
+- expected_values:
+    CHANGAN_HVBAT_SOC: 95.7
+  response: 7A90562F22F03BD

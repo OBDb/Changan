@@ -1,0 +1,39 @@
+# SYNTHETIC multi-frame ISO-TP responses built from GridLine's verified 22FD05 layout (no recorded 788 capture was found in GridLine). Values follow the DeepalS07Simulator ranges.
+command_id: 780.788.22FD05
+test_cases:
+- expected_values:
+    CHANGAN_ESP_BRAKE_PRESS: 12.0
+    CHANGAN_ESP_LAT_ACCEL: 0.0
+    CHANGAN_ESP_LONG_ACCEL: 0.0
+    CHANGAN_ESP_STEER_ANGLE: 0.0
+    CHANGAN_ESP_YAW_RATE: 0.0
+  response: |-
+    788100D62FD05007800
+    7882100000000000000
+- expected_values:
+    CHANGAN_ESP_BRAKE_PRESS: 0.0
+    CHANGAN_ESP_LAT_ACCEL: 0.32
+    CHANGAN_ESP_LONG_ACCEL: 0.18
+    CHANGAN_ESP_STEER_ANGLE: 35.0
+    CHANGAN_ESP_YAW_RATE: 8.0
+  response: |-
+    788100D62FD05000001
+    788215E001200200050
+- expected_values:
+    CHANGAN_ESP_BRAKE_PRESS: 0.0
+    CHANGAN_ESP_LAT_ACCEL: -0.32
+    CHANGAN_ESP_LONG_ACCEL: -0.12
+    CHANGAN_ESP_STEER_ANGLE: -14.7
+    CHANGAN_ESP_YAW_RATE: -4.1
+  response: |-
+    788100D62FD050000FF
+    788216DFFF4FFE0FFD7
+- expected_values:
+    CHANGAN_ESP_BRAKE_PRESS: 3.5
+    CHANGAN_ESP_LAT_ACCEL: 0.01
+    CHANGAN_ESP_LONG_ACCEL: 0.05
+    CHANGAN_ESP_STEER_ANGLE: -0.3
+    CHANGAN_ESP_YAW_RATE: -0.2
+  response: |-
+    788100D62FD050023FF
+    78821FD00050001FFFE
