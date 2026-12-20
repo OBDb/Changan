@@ -2,8 +2,8 @@
 command_id: 7A1.7A9.22F250
 test_cases:
 - expected_values:
-    CHANGAN_HVBAT_CELL_V_MAX: 4.243
+    CHANGAN_S07_HVBAT_CELL_V_MAX: 4.243
   response: 7A90562F2501093
 - expected_values:
-    CHANGAN_HVBAT_CELL_V_MAX: 4.211
+    CHANGAN_S07_HVBAT_CELL_V_MAX: 4.211
   response: 7A90562F2501073

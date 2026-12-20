@@ -2,11 +2,11 @@
 command_id: 7A1.7A9.22F229
 test_cases:
 - expected_values:
-    CHANGAN_HVBAT_A: 1.0
+    CHANGAN_S07_HVBAT_A: 1.0
   response: 7A90562F229271A
 - expected_values:
-    CHANGAN_HVBAT_A: 0.6
+    CHANGAN_S07_HVBAT_A: 0.6
   response: 7A90562F2292716
 - expected_values:
-    CHANGAN_HVBAT_A: -10.0
+    CHANGAN_S07_HVBAT_A: -10.0
   response: 7A90562F22926AC

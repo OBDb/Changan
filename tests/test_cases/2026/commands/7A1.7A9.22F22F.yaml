@@ -2,8 +2,8 @@
 command_id: 7A1.7A9.22F22F
 test_cases:
 - expected_values:
-    CHANGAN_HVBAT_SOC: 98.5
+    CHANGAN_S07_HVBAT_SOC: 98.5
   response: 7A90562F22F03D9
 - expected_values:
-    CHANGAN_HVBAT_SOC: 95.7
+    CHANGAN_S07_HVBAT_SOC: 95.7
   response: 7A90562F22F03BD

@@ -4,53 +4,53 @@
     { "hdr": "7A1", "rax": "7A9", "type": "battery" }
   ],
   "commands": [
-{ "hdr": "780", "rax": "788", "fcm1": true, "cmd": {"22": "FD05"}, "freq": 0.1,
+{ "hdr": "780", "rax": "788", "fcm1": true, "dbg": true, "cmd": {"22": "FD05"}, "freq": 0.1,
   "signals": [
-    {"id": "CHANGAN_ESP_BRAKE_PRESS", "path": "Brakes",      "fmt": {           "len": 16, "max": 250,              "div": 10,  "sign": true, "unit": "bars"    }, "name": "Master cylinder brake pressure"},
-    {"id": "CHANGAN_ESP_STEER_ANGLE", "path": "Control",     "fmt": {"bix": 16, "len": 16, "max": 780, "min": -780, "div": 10,  "sign": true, "unit": "degrees" }, "name": "Steering wheel angle"},
-    {"id": "CHANGAN_ESP_LONG_ACCEL",  "path": "Orientation", "fmt": {"bix": 32, "len": 16, "max": 5,   "min": -5,   "div": 100, "sign": true, "unit": "gravity" }, "name": "Longitudinal acceleration",      "suggestedMetric": "longitudinalAcceleration"},
-    {"id": "CHANGAN_ESP_LAT_ACCEL",   "path": "Orientation", "fmt": {"bix": 48, "len": 16, "max": 5,   "min": -5,   "div": 100, "sign": true, "unit": "gravity" }, "name": "Lateral acceleration",           "suggestedMetric": "lateralAcceleration"},
-    {"id": "CHANGAN_ESP_YAW_RATE",    "path": "Orientation", "fmt": {"bix": 64, "len": 16, "max": 150, "min": -150, "div": 10,  "sign": true, "unit": "degrees" }, "name": "Yaw rate",                       "description": "Yaw rate in degrees per second."}
+    {"id": "CHANGAN_S07_ESP_BRAKE_PRESS", "path": "Brakes",      "fmt": {           "len": 16, "max": 250,              "div": 10,  "sign": true, "unit": "bars"    }, "name": "Master cylinder brake pressure"},
+    {"id": "CHANGAN_S07_ESP_STEER_ANGLE", "path": "Control",     "fmt": {"bix": 16, "len": 16, "max": 780, "min": -780, "div": 10,  "sign": true, "unit": "degrees" }, "name": "Steering wheel angle"},
+    {"id": "CHANGAN_S07_ESP_LONG_ACCEL",  "path": "Orientation", "fmt": {"bix": 32, "len": 16, "max": 5,   "min": -5,   "div": 100, "sign": true, "unit": "gravity" }, "name": "Longitudinal acceleration",      "suggestedMetric": "longitudinalAcceleration"},
+    {"id": "CHANGAN_S07_ESP_LAT_ACCEL",   "path": "Orientation", "fmt": {"bix": 48, "len": 16, "max": 5,   "min": -5,   "div": 100, "sign": true, "unit": "gravity" }, "name": "Lateral acceleration",           "suggestedMetric": "lateralAcceleration"},
+    {"id": "CHANGAN_S07_ESP_YAW_RATE",    "path": "Orientation", "fmt": {"bix": 64, "len": 16, "max": 150, "min": -150, "div": 10,  "sign": true, "unit": "degrees" }, "name": "Yaw rate",                       "description": "Yaw rate in degrees per second."}
   ]},
 { "hdr": "7A1", "rax": "7A9", "cmd": {"22": "F228"}, "freq": 5,
   "signals": [
-    {"id": "CHANGAN_HVBAT_V", "path": "Battery", "fmt": { "len": 16, "max": 500, "div": 10, "unit": "volts" }, "name": "HV battery voltage", "suggestedMetric": "tractionBatteryVoltage"}
+    {"id": "CHANGAN_S07_HVBAT_V", "path": "Battery", "fmt": { "len": 16, "max": 500, "div": 10, "unit": "volts" }, "name": "HV battery voltage", "suggestedMetric": "tractionBatteryVoltage"}
   ]},
 { "hdr": "7A1", "rax": "7A9", "cmd": {"22": "F229"}, "freq": 1,
   "signals": [
-    {"id": "CHANGAN_HVBAT_A", "path": "Battery", "fmt": { "len": 16, "max": 1000, "min": -1000, "div": 10, "add": -1000, "unit": "amps" }, "name": "HV battery current", "suggestedMetric": "tractionBatteryCurrent", "description": "Offset-binary current with zero at raw 10000. Positive while discharging (driving, accessories), negative while charging or regenerating, as the BMS reports it. GridLine negates this for its battery-perspective display."}
+    {"id": "CHANGAN_S07_HVBAT_A", "path": "Battery", "fmt": { "len": 16, "max": 1000, "min": -1000, "div": 10, "add": -1000, "unit": "amps" }, "name": "HV battery current", "suggestedMetric": "tractionBatteryCurrent", "description": "High voltage battery current. Positive = discharging, negative = charging/regen."}
   ]},
 { "hdr": "7A1", "rax": "7A9", "cmd": {"22": "F22F"}, "freq": 5,
   "signals": [
-    {"id": "CHANGAN_HVBAT_SOC", "path": "Battery", "fmt": { "len": 16, "max": 100, "div": 10, "unit": "percent" }, "name": "HV battery state of charge (display)", "suggestedMetric": "stateOfCharge", "description": "Two-byte display SoC at 0.1% resolution."}
+    {"id": "CHANGAN_S07_HVBAT_SOC", "path": "Battery", "fmt": { "len": 16, "max": 100, "div": 10, "unit": "percent" }, "name": "HV battery state of charge (display)", "suggestedMetric": "stateOfCharge", "description": "Two-byte display SoC at 0.1% resolution."}
   ]},
 { "hdr": "7A1", "rax": "7A9", "cmd": {"22": "F250"}, "freq": 30,
   "signals": [
-    {"id": "CHANGAN_HVBAT_CELL_V_MAX", "path": "Battery", "fmt": { "len": 16, "max": 5, "div": 1000, "unit": "volts" }, "name": "HV battery maximum cell voltage"}
+    {"id": "CHANGAN_S07_HVBAT_CELL_V_MAX", "path": "Battery", "fmt": { "len": 16, "max": 5, "div": 1000, "unit": "volts" }, "name": "HV battery maximum cell voltage"}
   ]},
 { "hdr": "7A1", "rax": "7A9", "cmd": {"22": "F251"}, "freq": 30,
   "signals": [
-    {"id": "CHANGAN_HVBAT_CELL_V_MIN", "path": "Battery", "fmt": { "len": 16, "max": 5, "div": 1000, "unit": "volts" }, "name": "HV battery minimum cell voltage"}
+    {"id": "CHANGAN_S07_HVBAT_CELL_V_MIN", "path": "Battery", "fmt": { "len": 16, "max": 5, "div": 1000, "unit": "volts" }, "name": "HV battery minimum cell voltage"}
   ]},
 { "hdr": "7A1", "rax": "7A9", "cmd": {"22": "F252"}, "freq": 30,
   "signals": [
-    {"id": "CHANGAN_HVBAT_T_MAX", "path": "Battery", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "HV battery maximum temperature"}
+    {"id": "CHANGAN_S07_HVBAT_T_MAX", "path": "Battery", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "HV battery maximum temperature"}
   ]},
 { "hdr": "7A1", "rax": "7A9", "cmd": {"22": "F253"}, "freq": 30,
   "signals": [
-    {"id": "CHANGAN_HVBAT_T_MIN", "path": "Battery", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "HV battery minimum temperature"}
+    {"id": "CHANGAN_S07_HVBAT_T_MIN", "path": "Battery", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "HV battery minimum temperature"}
   ]},
 { "hdr": "7A1", "rax": "7A9", "cmd": {"22": "F25B"}, "freq": 5,
   "signals": [
-    {"id": "CHANGAN_CHG_REQ_A", "path": "Battery", "fmt": { "len": 16, "max": 500, "div": 10, "unit": "amps" }, "name": "Requested charge current"}
+    {"id": "CHANGAN_S07_CHG_REQ_A", "path": "Battery", "fmt": { "len": 16, "max": 500, "div": 10, "unit": "amps" }, "name": "Requested charge current"}
   ]},
 { "hdr": "7A1", "rax": "7A9", "cmd": {"22": "F25C"}, "freq": 5,
   "signals": [
-    {"id": "CHANGAN_CHG_STATUS", "path": "Battery", "name": "Charging status", "fmt": {"len": 8, "map": {
-          "0": { "description": "Idle",     "value": "Idle" },
-          "1": { "description": "Charging", "value": "Charging" },
-          "2": { "description": "Complete", "value": "Complete" },
-          "3": { "description": "Stopped",  "value": "Stopped" }
+    {"id": "CHANGAN_S07_CHG_STATUS", "path": "Battery", "name": "Charging status", "fmt": {"len": 8, "map": {
+          "0": { "description": "IDLE",     "value": "IDLE" },
+          "1": { "description": "CHARGING", "value": "CHARGING" },
+          "2": { "description": "COMPLETE", "value": "COMPLETE" },
+          "3": { "description": "STOPPED",  "value": "STOPPED" }
         }}
     }
   ]}

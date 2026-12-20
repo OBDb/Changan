@@ -2,8 +2,8 @@
 command_id: 7A1.7A9.22F228
 test_cases:
 - expected_values:
-    CHANGAN_HVBAT_V: 406.3
+    CHANGAN_S07_HVBAT_V: 406.3
   response: 7A90562F2280FDF
 - expected_values:
-    CHANGAN_HVBAT_V: 403.2
+    CHANGAN_S07_HVBAT_V: 403.2
   response: 7A90562F2280FC0

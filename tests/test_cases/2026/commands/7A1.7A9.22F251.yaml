@@ -2,8 +2,8 @@
 command_id: 7A1.7A9.22F251
 test_cases:
 - expected_values:
-    CHANGAN_HVBAT_CELL_V_MIN: 4.226
+    CHANGAN_S07_HVBAT_CELL_V_MIN: 4.226
   response: 7A90562F2511082
 - expected_values:
-    CHANGAN_HVBAT_CELL_V_MIN: 4.195
+    CHANGAN_S07_HVBAT_CELL_V_MIN: 4.195
   response: 7A90562F2511063

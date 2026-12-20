@@ -2,8 +2,8 @@
 command_id: 7A1.7A9.22F253
 test_cases:
 - expected_values:
-    CHANGAN_HVBAT_T_MIN: 11
+    CHANGAN_S07_HVBAT_T_MIN: 11
   response: 7A90462F25333
 - expected_values:
-    CHANGAN_HVBAT_T_MIN: 12
+    CHANGAN_S07_HVBAT_T_MIN: 12
   response: 7A90462F25334

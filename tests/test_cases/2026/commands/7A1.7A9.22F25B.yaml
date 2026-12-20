@@ -2,8 +2,8 @@
 command_id: 7A1.7A9.22F25B
 test_cases:
 - expected_values:
-    CHANGAN_CHG_REQ_A: 0.0
+    CHANGAN_S07_CHG_REQ_A: 0.0
   response: 7A90562F25B0000
 - expected_values:
-    CHANGAN_CHG_REQ_A: 32.0
+    CHANGAN_S07_CHG_REQ_A: 32.0
   response: 7A90562F25B0140
