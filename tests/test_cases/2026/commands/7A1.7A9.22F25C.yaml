@@ -1,4 +1,4 @@
-# Real capture from Dan's 2026 UK Deepal S07 (GridLine-OBD-Summary.md / decoder_tests.swift 'verified' frames). Cases 00/01/03: Synthetic frame from GridLine decoder_tests.swift (not a recorded capture).
+# Case 1 (02, Complete): live capture from a 2026 UK Changan Deepal S07 (Vgate iCar Pro BLE adapter). Cases 2-4 (00 Idle, 01 Charging, 03 Stopped): Synthetic test frame (not a recorded capture).
 command_id: 7A1.7A9.22F25C
 test_cases:
 - expected_values:

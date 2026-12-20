@@ -1,4 +1,4 @@
-# SYNTHETIC multi-frame ISO-TP responses built from GridLine's verified 22FD05 layout (no recorded 788 capture was found in GridLine). Values follow the DeepalS07Simulator ranges.
+# SYNTHETIC multi-frame ISO-TP responses built from the 22FD05 layout observed live while driving a 2026 UK Changan Deepal S07. No recorded 788 responses are included; replace with raw captures when available.
 command_id: 780.788.22FD05
 test_cases:
 - expected_values:

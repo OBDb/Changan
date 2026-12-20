@@ -1,4 +1,4 @@
-# Real capture from Dan's 2026 UK Deepal S07 (GridLine-OBD-Summary.md / decoder_tests.swift 'verified' frames). Second: Simulator frame from GridLine DeepalS07Simulator, modelled on Dan's live capture (decoder_tests.swift 'exact live-captured hex frames'). Third: Synthetic frame from GridLine decoder_tests.swift (not a recorded capture).
+# Case 1: live capture from a 2026 UK Changan Deepal S07 (Vgate iCar Pro BLE adapter). Case 2: Simulator frame modelled on a live capture from the same car (not itself a recorded capture). Case 3: Synthetic test frame (not a recorded capture).
 command_id: 7A1.7A9.22F252
 test_cases:
 - expected_values:
